@@ -2,14 +2,13 @@ import requests,json,os
 import datetime
 import pandas as pd
 
-# # pushplus秘钥
-# sckey = os.environ.get("PUSHPLUS_TOKEN", "")
-
-# # glados账号cookie
-# cookies= os.environ.get("GLADOS_COOKIE", []).split("&")
-
+# pushplus秘钥
 sckey = os.environ.get("PUSHPLUS_TOKEN", "")
-cookies = os.environ.get("GLADOS_COOKIE", "").split("&")
+
+# glados账号cookie
+cookies= os.environ.get("GLADOS_COOKIE", []).split("&")
+
+
 if cookies[0] == "":
     print('未获取到COOKIE变量') 
     cookies = []
